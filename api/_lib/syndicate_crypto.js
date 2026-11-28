@@ -57,12 +57,11 @@ function parseCookies(req) {
 
 async function notifyGpAudit(subject, fieldsObj) {
   try {
-    await fetch('https://formsubmit.co/ajax/mikejacobs@berkeley.edu', {
+    await fetch('https://formsubmit.co/ajax/michaelsamsonjacobs@gmail.com', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({
         _subject: subject,
-        _cc: 'michaelsamsonjacobs@gmail.com',
         _template: 'table',
         ...fieldsObj,
       }),
